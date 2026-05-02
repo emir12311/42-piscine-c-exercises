@@ -6,7 +6,7 @@
 /*   By: emir12311 <emir12311.dev@gmail.com>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/02 20:00:00 by emir12311         #+#    #+#             */
-/*   Updated: 2026/05/02 20:03:28 by emir12311        ###   ########.fr       */
+/*   Updated: 2026/05/02 21:43:31 by emir12311        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*ft_strupcase(char *str)
 	while (str[i] != '\0')
 	{
 		if ('a' <= str[i] && str[i] <= 'z')
-			str[i] -= 32; /*the difference between lowercase and uppercase ASCII characters*/
+			str[i] -= 32;
 		i++;
 	}
 	return (str);
